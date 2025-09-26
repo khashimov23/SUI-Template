@@ -11,7 +11,7 @@ import SwiftUI
 struct NavigatorApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationViewAssembly.make()
         }
     }
 }

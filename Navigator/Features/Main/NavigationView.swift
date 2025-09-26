@@ -28,5 +28,5 @@ struct NavigationView: View {
 }
 
 #Preview {
-    NavigationView()
+    NavigationView(viewModel: NavigationViewModel())
 }

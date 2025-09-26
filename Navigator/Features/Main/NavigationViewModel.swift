@@ -50,6 +50,7 @@ extension NavigationViewModel.Route {
     var destination: some View {
         switch self {
         case .child:
+            EmptyView()
             // ChildAssembly.make()
         }
     }
