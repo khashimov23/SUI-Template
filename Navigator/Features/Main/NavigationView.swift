@@ -1,5 +1,5 @@
 //
-//  ContentView.swift
+//  NavigationView.swift
 //  Navigator
 //
 //  Created by Shavkat Khoshimov on 25/09/25.
@@ -7,7 +7,15 @@
 
 import SwiftUI
 
-struct ContentView: View {
+private typealias NavigationPath = NavigationViewModel.Route
+
+struct NavigationView: View {
+    @Bindable var viewModel: NavigationViewModel
+    
+    init(viewModel: NavigationViewModel) {
+        self._viewModel = Bindable(wrappedValue: viewModel)
+    }
+    
     var body: some View {
         VStack {
             Image(systemName: "globe")
@@ -20,5 +28,5 @@ struct ContentView: View {
 }
 
 #Preview {
-    ContentView()
+    NavigationView()
 }
